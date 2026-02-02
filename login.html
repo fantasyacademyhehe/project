@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Returning Student Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Cormorant+Garamond:wght@500&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="login-hero">
+
+    <h1 class="login-title shimmer-text">Returning Student</h1>
+
+    <div class="login-card">
+
+      <form id="loginForm">
+
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="loginName" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="loginPassword" placeholder="Enter your password" required>
+        </div>
+
+        <p id="loginError" class="login-error">
+          Incorrect name or password
+        </p>
+
+        <button type="submit" class="submit-btn">
+          Enter Dashboard
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>

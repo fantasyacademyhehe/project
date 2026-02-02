@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard | Crystal Academy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="navbar">
+    <div class="logo">✦ Crystal Academy</div>
+  </header>
+
+  <!-- PROFILE PAPER -->
+  <section class="dashboard">
+    <div class="profile-paper">
+
+      <h1 class="section-title">My Profile</h1>
+
+      <!-- TOP ROW -->
+      <div class="profile-top">
+
+        <!-- PROFILE PIC -->
+        <div class="profile-pic-box">
+          <input type="file" id="profileUpload" accept="image/*" hidden>
+          <div class="upload-circle" id="profileCircle">
+            <span>+</span>
+          </div>
+        </div>
+
+        <!-- INFO CARD -->
+        <div class="info-card gold-card">
+          <h2 id="studentName">Student Name</h2>
+          <p id="studentAge">Age</p>
+          <hr>
+          <p id="studentEmail">Email</p>
+        </div>
+
+      </div>
+
+      <!-- ELEMENT ROW -->
+      <div class="element-section">
+
+        <div class="element-image-card gold-card">
+          <input type="file" id="elementUpload" accept="image/*" hidden>
+          <div class="element-image" id="elementImage">
+            <span>+</span>
+          </div>
+        </div>
+
+        <div class="element-name-card gold-card">
+          <h3>Element</h3>
+          <p id="elementName">—</p>
+        </div>
+
+      </div>
+
+      <!-- EXTRA IMAGES -->
+      <div class="extra-images">
+        <div class="image-box" data-index="0"></div>
+        <div class="image-box" data-index="1"></div>
+        <div class="image-box" data-index="2"></div>
+        <div class="image-box" data-index="3"></div>
+        <div class="image-box" data-index="4"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>

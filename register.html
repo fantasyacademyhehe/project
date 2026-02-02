@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>New Student Registration | Crystal Academy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">✦Crystal Academy</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="portal.html">Portal</a>
+    </nav>
+  </header>
+
+  <!-- REGISTRATION HERO -->
+  <section class="reg-hero">
+    <h1 class="reg-title shimmer-text">New Student Registration</h1>
+
+    <div class="reg-card">
+
+      <form id="regForm">
+        <!-- Basic Info -->
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="age">Age</label>
+          <input type="number" id="age" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" required>
+        </div>
+
+        <!-- Element Questions -->
+        <h2 class="element-title shimmer-text">Discover Your Element</h2>
+        <p class="element-subtitle">Answer these fun questions to reveal your magical element!</p>
+
+        <div class="element-question">
+          <label>Which describes you best?</label>
+          <select id="q1" required>
+            <option value="">Select</option>
+            <option value="Water">Calm & Caring</option>
+            <option value="Air">Curious & Creative</option>
+            <option value="Fire">Bold & Passionate</option>
+            <option value="Earth">Patient & Strong</option>
+          </select>
+        </div>
+
+        <div class="element-question">
+          <label>What’s your favorite activity?</label>
+          <select id="q2" required>
+            <option value="">Select</option>
+            <option value="Water">Meditating or reading</option>
+            <option value="Air">Exploring new ideas</option>
+            <option value="Fire">Competitive sports</option>
+            <option value="Earth">Gardening or building</option>
+          </select>
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="submit-btn">Submit Registration</button>
+      </form>
+    </div>
+
+    <!-- Registration Complete Pop-up -->
+    <div class="reg-complete-card" id="regCompleteCard">
+      <h2>🎉 Registration Completed!</h2>
+      <p>You can now log in to your student portal to see your element and profile.</p>
+      <button id="returnPortal">Return to Portal</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="lux-footer reveal-footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h3 class="footer-title shimmer-text">Crystal Academy</h3>
+        <p class="footer-text">A prestigious institution nurturing magical talent.</p>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="portal.html">Portal</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Connect With Us</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H8v-3h2.4V9.5c0-2.4 1.4-3.7 3.6-3.7 1 0 2 .1 2 .1v2.3h-1.2c-1.2 0-1.6.8-1.6 1.5V12H16l-.5 3h-2.3v7A10 10 0 0 0 22 12z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2025 Crystal Academy. All rights reserved.</div>
+  </footer>
+
+  <!-- JS -->
+  <script src="main.js"></script>
+  <script src="portal.js"></script>
+</body>
+</html>
